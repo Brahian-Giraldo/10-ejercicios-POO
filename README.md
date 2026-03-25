@@ -1,6 +1,6 @@
 # 📚 Proyecto de Programación Orientada a Objetos (POO)
 
-Colección de 9 ejercicios prácticos para aprender y aplicar los conceptos fundamentales de Programación Orientada a Objetos en Python.
+Colección de 10 ejercicios prácticos para aprender y aplicar los conceptos fundamentales de Programación Orientada a Objetos en Python.
 
 ## 🎯 Objetivo del Proyecto
 
@@ -25,6 +25,7 @@ POO Brahian/
 ├── ejercicio 7/          # Vehículos (Herencia Abstracta)
 ├── ejercicio 8/          # Sistema de Pedidos (Asociación Múltiple)
 ├── ejercicio 9/          # Zoológico (Sistema Complejo)
+├── ejercicio 10/         # Zoológico Mejorado (Encapsulamiento Avanzado)
 └── README.md
 ```
 
@@ -84,6 +85,13 @@ POO Brahian/
 - Clases: `Animal`, `Mamifero`, `Aves`, `Cuidador`, `Jaula`
 - Polimorfismo avanzado
 
+### 🐾 Ejercicio 10: Zoológico Mejorado
+**Concepto:** Encapsulamiento Avanzado
+- Versión mejorada del sistema de zoológico
+- Atributos privados con getters/setters en la clase base
+- Mayor control de acceso y validación de datos
+- Mismo sistema complejo con mejor encapsulamiento
+
 ## 🔧 Requisitos
 
 - Python 3.7+
@@ -123,6 +131,7 @@ done
 | 7         | ✅        | ✅              | ✅           | ❌         | ❌         |
 | 8         | ❌        | ✅              | ❌           | ✅         | ✅         |
 | 9         | ✅        | ✅              | ✅           | ✅         | ✅         |
+| 10        | ✅        | ✅              | ✅           | ✅         | ✅         |
 
 ## 📚 Material de Aprendizaje
 
